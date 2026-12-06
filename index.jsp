@@ -1,2 +1,1 @@
-Welcome to Banking Application
-New Banking Dashboard
+Banking Application
