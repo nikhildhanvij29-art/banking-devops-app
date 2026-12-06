@@ -1,2 +1,1 @@
-Banking Application
-New Login Feature
+Welcome to Banking Application
