@@ -1,1 +1,1 @@
-Welcome to Secure Banking Application
+Welcome to Online Banking Application
